@@ -121,8 +121,8 @@ if os.path.exists(frontend_path):
 if __name__ == "__main__":
     import uvicorn
     import sys
-    # Extract port from command line if --port is passed
-    port = 8080
+    # Extract port from command line if --port is passed. Default to 7860 for HF Spaces.
+    port = 7860
     if "--port" in sys.argv:
         try:
             port = int(sys.argv[sys.argv.index("--port") + 1])

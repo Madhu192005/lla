@@ -12,7 +12,8 @@ COPY . .
 # Set environment variables
 ENV PYTHONPATH="${PYTHONPATH}:/app/linux-log/linux-log"
 
-EXPOSE 8080
+# Hugging Face Spaces uses port 7860 by default
+EXPOSE 7860
 
 # Run the API from the correct nested path
-CMD ["uvicorn", "linux-log.linux-log.api.app:app", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["uvicorn", "linux-log.linux-log.api.app:app", "--host", "0.0.0.0", "--port", "7860"]
