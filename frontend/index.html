@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Log Analyzer | AI-Powered Diagnostics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="brand">
+                <div class="logo-icon"></div>
+                <h1>Linux Log <span>Analyzer</span></h1>
+            </div>
+            <div class="server-status">
+                <span class="status-dot pulsing"></span>
+                <span class="status-text">AI CORE ACTIVE</span>
+            </div>
+        </header>
+
+        <section class="analysis-section">
+            <div class="input-card glass">
+                <div class="card-header">
+                    <span class="terminal-dots"></span>
+                    <h3>Input Diagnostics</h3>
+                </div>
+                <div class="input-wrapper">
+                    <textarea id="logInput" placeholder="Paste your system logs or error messages here... (e.g. Kernel panic detected)"></textarea>
+                    <button id="analyzeBtn" class="primary-btn">
+                        <span>Analyze Log</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+                <div class="quick-actions">
+                    <p>Try standard patterns:</p>
+                    <div class="chips">
+                        <span class="chip" data-log="User login successful">Login Success</span>
+                        <span class="chip" data-log="Database connection failed">DB Error</span>
+                        <span class="chip" data-log="Kernel panic detected">Kernel Panic</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-card glass">
+                <div class="card-header">
+                    <span class="terminal-dots"></span>
+                    <h3>Diagnostic Summary</h3>
+                </div>
+                <div id="welcomeMessage" class="empty-state">
+                    <div class="empty-icon">🔍</div>
+                    <p>Awaiting system logs for deep analysis...</p>
+                </div>
+                <div id="resultsContent" class="results-content hidden">
+                    <div class="severity-badge-container">
+                        <span id="severityBadge" class="severity-badge">INFO</span>
+                    </div>
+                    <div class="summary-box">
+                        <p id="summaryText"></p>
+                    </div>
+                    <div class="meta-info">
+                        <div class="meta-item">
+                            <span class="label">IDENTIFIED PATTERN</span>
+                            <span id="patternText" class="value">Neural Classification</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">TIMESTAMP</span>
+                            <span id="timestampText" class="value">--:--:--</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="loader" class="loader hidden">
+                    <div class="spinner"></div>
+                    <p>Processing via DistilBERT...</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 AI-Powered Linux Diagnostics System. Powered by DistilBERT.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+message,severity
+Unable to connect to remote server,ERROR
+Service started normally,INFO
+Network interface initialized,INFO
+Disk space running low,WARNING
+Memory usage reached 80 percent,WARNING
+Kernel panic detected,CRITICAL
+Disk space running low,WARNING
+Application response time increased,WARNING
+Unable to connect to remote server,ERROR
+Backup completed successfully,INFO
+Disk failure imminent,CRITICAL
+CPU usage exceeded threshold,WARNING
+Memory allocation failure detected,CRITICAL
+Memory usage reached 80 percent,WARNING
+Disk failure imminent,CRITICAL
+Service crashed unexpectedly,ERROR
+Disk space running low,WARNING
+Network interface initialized,INFO
+Authentication failed for root user,ERROR
+Authentication failed for root user,ERROR
+Disk mounted successfully,INFO
+Network interface initialized,INFO
+Kernel panic detected,CRITICAL
+Memory usage reached 80 percent,WARNING
+Application response time increased,WARNING
+Critical filesystem corruption detected,CRITICAL
+Multiple failed login attempts detected,CRITICAL
+Permission denied while accessing file,ERROR
+User login successful,INFO
+Database connection failed,ERROR
+Disk mounted successfully,INFO
+Permission denied while accessing file,ERROR
+Network interface initialized,INFO
+Unable to connect to remote server,ERROR
+System overheating detected,CRITICAL
+Backup completed successfully,INFO
+Authentication failed for root user,ERROR
+Database connection failed,ERROR
+Application response time increased,WARNING
+Service started normally,INFO
+High network latency detected,WARNING
+Network interface initialized,INFO
+Backup completed successfully,INFO
+Memory usage reached 80 percent,WARNING
+Kernel panic detected,CRITICAL
+Database connection failed,ERROR
+Kernel panic detected,CRITICAL
+System overheating detected,CRITICAL
+Disk mounted successfully,INFO
+CPU usage exceeded threshold,WARNING
+Service crashed unexpectedly,ERROR
+Backup completed successfully,INFO
+Database connection failed,ERROR
+Authentication failed for root user,ERROR
+CPU usage exceeded threshold,WARNING
+System boot completed successfully,INFO
+Frequent reconnect attempts observed,WARNING
+Database connection failed,ERROR
+System boot completed successfully,INFO
+Authentication failed for root user,ERROR
+File not found exception,ERROR
+High network latency detected,WARNING
+Disk mounted successfully,INFO
+Critical filesystem corruption detected,CRITICAL
+Critical filesystem corruption detected,CRITICAL
+Service crashed unexpectedly,ERROR
+Kernel panic detected,CRITICAL
+Disk failure imminent,CRITICAL
+Disk space running low,WARNING
+Database connection failed,ERROR
+Backup completed successfully,INFO
+Kernel panic detected,CRITICAL
+Multiple failed login attempts detected,CRITICAL
+Critical filesystem corruption detected,CRITICAL
+CPU usage exceeded threshold,WARNING
+System boot completed successfully,INFO
+User login successful,INFO
+Authentication failed for root user,ERROR
+File not found exception,ERROR
+Application response time increased,WARNING
+Memory allocation failure detected,CRITICAL
+Frequent reconnect attempts observed,WARNING
+Memory allocation failure detected,CRITICAL
+Memory allocation failure detected,CRITICAL
+Disk space running low,WARNING
+Database connection failed,ERROR
+Application response time increased,WARNING
+System overheating detected,CRITICAL
+Service started normally,INFO
+System boot completed successfully,INFO
+Kernel panic detected,CRITICAL
+Memory allocation failure detected,CRITICAL
+Disk space running low,WARNING
+Backup completed successfully,INFO
+Memory usage reached 80 percent,WARNING
+Application response time increased,WARNING
+Unable to connect to remote server,ERROR
+Authentication failed for root user,ERROR
+Critical filesystem corruption detected,CRITICAL
+Backup completed successfully,INFO

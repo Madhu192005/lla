@@ -1,0 +1,17 @@
+message,severity
+System boot completed,INFO
+User login successful,INFO
+Disk mounted successfully,INFO
+Service started normally,INFO
+Memory usage reached 80 percent,WARNING
+CPU usage exceeded threshold,WARNING
+Disk space running low,WARNING
+High network latency detected,WARNING
+Authentication failed for root user,ERROR
+Database connection failed,ERROR
+File not found exception,ERROR
+Permission denied while accessing file,ERROR
+Kernel panic detected,CRITICAL
+System overheating detected,CRITICAL
+Multiple failed login attempts detected,CRITICAL
+Disk failure imminent,CRITICAL

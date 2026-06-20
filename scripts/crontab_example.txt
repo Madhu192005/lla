@@ -1,0 +1,11 @@
+# Linux Log Analyzer Cron Jobs
+# Edit with 'crontab -e'
+
+# Rotate logs every day at midnight
+0 0 * * * /app/linux-log/linux-log/scripts/rotate_logs.sh >> /app/data/cron.log 2>&1
+
+# Collect and ingest logs every hour
+0 * * * * /app/linux-log/linux-log/scripts/collect_logs.sh >> /app/data/cron.log 2>&1
+
+# Optional: Retrain model every Sunday at 2 AM
+0 2 * * 0 python3 /app/train_model.py >> /app/data/train_cron.log 2>&1

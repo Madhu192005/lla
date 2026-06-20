@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+pandas
+scikit-learn
+datasets
+accelerate
+google-cloud-storage
+python-multipart
